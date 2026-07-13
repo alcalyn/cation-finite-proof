@@ -1,0 +1,24 @@
+  [1/550 schedules, 0 structures, 0 embeddable, 0 undecided]
+  [2/550 schedules, 0 structures, 0 embeddable, 0 undecided]
+  [3/550 schedules, 4 structures, 0 embeddable, 0 undecided]
+  [4/550 schedules, 4 structures, 0 embeddable, 0 undecided]
+  [5/550 schedules, 4 structures, 0 embeddable, 0 undecided]
+  [6/550 schedules, 4 structures, 0 embeddable, 0 undecided]
+  [7/550 schedules, 4 structures, 0 embeddable, 0 undecided]
+  [8/550 schedules, 11 structures, 0 embeddable, 0 undecided]
+  [9/550 schedules, 19 structures, 0 embeddable, 0 undecided]
+  [10/550 schedules, 27 structures, 0 embeddable, 0 undecided]
+  [11/550 schedules, 34 structures, 0 embeddable, 0 undecided]
+  [12/550 schedules, 44 structures, 0 embeddable, 0 undecided]
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc1 Bs Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc1 Bs Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc1 Bs Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc1 Bs Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+  [13/550 schedules, 244 structures, 0 embeddable, 4 undecided]
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+L=14: UNDECIDED: Bc1 Wq Bc2 Ws Bc2 Ws Bq Wc2 Bq Wc2 Bs Wc2 Bq Wq (3 components need close pass (unimplemented))
+  [14/550 schedules, 610 structures, 0 embeddable, 10 undecided]
