@@ -1,0 +1,12 @@
+[package]
+name = "cation-proof"
+version = "0.1.0"
+edition = "2021"
+description = "Cycle search and refutation for the connection game Cation"
+
+[dependencies]
+batsat = "0.6"
+rayon = "1.12"
+
+[profile.release]
+debug = 1

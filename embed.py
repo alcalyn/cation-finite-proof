@@ -150,11 +150,14 @@ class Embedder:
         return out
 
     # ---------- constraint construction ----------
-    def constraints(self, pos, only_comp=None):
+    def constraints(self, pos, only_comp=None, relax_foreign_z=False):
         """pos: class -> point for ALL classes (others may be far).
         only_comp: restrict generated constraints to those whose points lie
         in the region of that component (used for standalone checks; the
         component must then be placed near the origin, others >= 500 away).
+        relax_foreign_z: drop the static-point conditions of a Case-B skip
+        whose z belongs to another component. Needed by the wildcard check: if
+        that component is close, z may justify an empty static point here.
         Returns (varpts, cons) or None. cons: (kind, payload, time)."""
         cls_at = {p: c for c, p in pos.items()}
         comp_pts = None
@@ -234,6 +237,8 @@ class Embedder:
                             for (d, o1, o2) in sqs]
                     if not add_or(alts, j):
                         return None
+                if relax_foreign_z and caseB and not near_comp(z):
+                    continue
                 shell = set()
                 for c in range(self.ncls):
                     p0 = pos[c]
@@ -436,8 +441,10 @@ def check_structure(sched, rem, succ, cls, stats=None):
             if Embedder.solve(varpts, cons) is not None:
                 found = e
                 break
-            if not wild and Embedder.solve(varpts, cons, wildcard=True) is not None:
-                wild = True
+            if not wild:
+                rel = emb.constraints(pos, only_comp=ci, relax_foreign_z=True)
+                if Embedder.solve(*rel, wildcard=True) is not None:
+                    wild = True
         per_comp_sat.append(found)
         if found is None and not wild:
             return ('DEAD', f"component {ci} wildcard-unsatisfiable")

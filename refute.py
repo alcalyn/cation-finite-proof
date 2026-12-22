@@ -17,10 +17,11 @@ A refill structure consists of:
       * succ != rem[t] + 1 [Lemma 6: hot ko shadow — the vacated point is
         hot for the removed color and every completion is banned at u+1;
         for the other color, u+1 has wrong parity anyway];
-      * if the successor placement is QUIET, some capture turn must lie
-        strictly between rem[t] and succ [natal-square breaker: the vacated
-        point stays hot until one of the three surviving crosscut stones
-        disappears, which requires some removal in between].
+      * if the successor placement is QUIET and made by the VICTIM, some
+        capture turn must lie strictly between rem[t] and succ [natal-square
+        breaker: the vacated point stays hot for the victim until one of the
+        three surviving crosscut stones disappears, which requires some
+        removal in between]. The capturer may refill quietly at once.
 
 Necessary geometric conditions checked on point classes:
   - removals at capture turn u lie in N(point placed at u): forced
@@ -116,8 +117,10 @@ def analyze(sched, verbose=False, geom_checks=True):
                 if (t2 - u) % L == 1:
                     continue  # Lemma 6 shadow (u+1 is also wrong parity for
                               # the other color; for same color it's banned-hot)
-                # quiet successor needs a breaker capture strictly between
-                if sched[t2] == 'q':
+                # quiet refill BY THE VICTIM needs a breaker capture strictly
+                # between. The capturer (same parity as u) needs none: the
+                # natal square only threatens the victim's color.
+                if sched[t2] == 'q' and (t2 - u) % 2 == 1:
                     if not any(sched[v] in ('c1', 'c2')
                                for v in cyc_between(u, t2, L)):
                         continue

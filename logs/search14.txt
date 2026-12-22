@@ -1,0 +1,21 @@
+L=14: 3 feasible structures
+  481/151: Bc2 Wq Bc2 Wq Bc2 Ws Bq Wc2 Bq Wc2 Bq Wc2 Bs Wq, active points [[0, 3, 8, 5], [1, 4, 10, 7], [2, 6, 11, 9]]
+  481/152: Bc2 Wq Bc2 Wq Bc2 Ws Bq Wc2 Bq Wc2 Bq Wc2 Bs Wq, active points [[0, 3, 8, 5], [1, 4, 10, 7, 2, 6, 9]]
+  481/163: Bc2 Wq Bc2 Wq Bc2 Ws Bq Wc2 Bq Wc2 Bq Wc2 Bs Wq, active points [[0, 3, 7, 1, 4, 9, 6], [2, 5, 10, 8]]
+  5x5, structure 481/151: 0 cycles
+  5x5, structure 481/152: 0 cycles
+  5x5, structure 481/163: 0 cycles
+5x5: 0 structures give 0 distinct cycles, 0 new (32.8ms)
+  6x6, structure 481/151: 0 cycles
+  6x6, structure 481/152: 1 cycles
+  6x6, structure 481/163: 1 cycles
+6x6: 2 structures give 1 distinct cycles, 1 new (226.2ms)
+  7x7, structure 481/151: 22 cycles
+  7x7, structure 481/152: 4 cycles
+  7x7, structure 481/163: 4 cycles
+7x7: 3 structures give 26 distinct cycles, 25 new (1.1s)
+  8x8, structure 481/151: 166 cycles
+  8x8, structure 481/152: 9 cycles
+  8x8, structure 481/163: 9 cycles
+8x8: 3 structures give 175 distinct cycles, 149 new (3.7s)
+175 distinct cycles, 175 with a game from the empty board -> records/cycles14.txt
