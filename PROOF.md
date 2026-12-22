@@ -215,7 +215,8 @@ corrections and are kept only as history; the current results are in `logs/`.
 - **4×4: ACYCLIC — 157 737 703 reachable states** (`search4.c`, DFS
   back-edge detection over the full reachable graph, skips, locks and all;
   max DFS depth 53). Locked (skip) states are *common* in random play on
-  4×4–6×6 — the skip phenomenon is real, yet produces no cycle.
+  4×4–6×6 — the skip phenomenon is real. It
+  produces no cycle on 4×4, but it does on 6×6 (§6).
 - Every game on boards up to 4×4 provably terminates.
 
 Historical note: an early engine bug (removals as per-crosscut choice
